@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title" font-family="sans-serif">
+<title id="title">早坂啓寿 / Hayasaka Hirotoshi</title>
+<rect x="1" y="1" width="1198" height="358" rx="28" fill="#FFFFFF" stroke="#DCE5F1"/>
+<rect x="48" y="46" width="54" height="5" rx="2" fill="#2563EB"/>
+<text x="48" y="93" font-size="14" font-weight="700" fill="#2563EB">ENGINEER / INDEPENDENT</text>
+<text x="48" y="166" font-size="46" font-weight="700" fill="#14243D">早坂啓寿 / Hayasaka Hirotoshi</text>
+<text x="48" y="222" font-size="28" font-weight="400" fill="#53657B">フリーランスエンジニア — Python / React / AIワークフロー</text>
+<rect x="48" y="260" width="1104" height="60" rx="16" fill="#F5F8FD"/>
+<text x="70" y="298" font-size="24" font-weight="400" fill="#14243D">AIをワークフローの1パーツとして扱い、AI同士に議論・検証させる</text>
+</svg>

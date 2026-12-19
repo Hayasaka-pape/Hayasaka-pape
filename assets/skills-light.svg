@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title" font-family="sans-serif">
+<title id="title">スキル・資格</title>
+<rect x="1" y="1" width="1198" height="418" rx="28" fill="#FFFFFF" stroke="#DCE5F1"/>
+<rect x="40" y="39" width="5" height="34" rx="2" fill="#2563EB"/>
+<text x="60" y="67" font-size="30" font-weight="700" fill="#14243D">スキル・資格</text>
+<text x="950" y="65" font-size="12" font-weight="400" fill="#53657B">SKILLS &amp; CREDENTIALS</text>
+<rect x="40" y="94" width="1120" height="51" rx="16" fill="#F5F8FD"/>
+<text x="60" y="127" font-size="20" font-weight="700" fill="#2563EB">Backend</text>
+<text x="264" y="127" font-size="23" font-weight="400" fill="#14243D">Python, FastAPI, Django</text>
+<rect x="40" y="155" width="1120" height="51" rx="16" fill="#F5F8FD"/>
+<text x="60" y="188" font-size="20" font-weight="700" fill="#2563EB">Frontend</text>
+<text x="264" y="188" font-size="23" font-weight="400" fill="#14243D">React, TypeScript</text>
+<rect x="40" y="216" width="1120" height="51" rx="16" fill="#F5F8FD"/>
+<text x="60" y="249" font-size="20" font-weight="700" fill="#2563EB">Infra・Tools</text>
+<text x="264" y="249" font-size="23" font-weight="400" fill="#14243D">Docker, GitHub PR開発</text>
+<rect x="40" y="277" width="1120" height="51" rx="16" fill="#F5F8FD"/>
+<text x="60" y="310" font-size="20" font-weight="700" fill="#2563EB">AI</text>
+<text x="264" y="310" font-size="23" font-weight="400" fill="#14243D">Claude Code, Codex, 生成AIコードレビュー</text>
+<rect x="40" y="338" width="1120" height="51" rx="16" fill="#F5F8FD"/>
+<text x="60" y="371" font-size="20" font-weight="700" fill="#2563EB">資格</text>
+<text x="264" y="371" font-size="23" font-weight="400" fill="#14243D">日商簿記1級, TOEIC 800</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title" font-family="sans-serif">
+<title id="title">これまでの歩み</title>
+<rect x="1" y="1" width="1198" height="518" rx="28" fill="#101C30" stroke="#30435F"/>
+<rect x="40" y="39" width="5" height="34" rx="2" fill="#7DD3FC"/>
+<text x="60" y="67" font-size="30" font-weight="700" fill="#FFFFFF">これまでの歩み</text>
+<text x="1040" y="65" font-size="12" font-weight="400" fill="#BAC9DE">EXPERIENCE</text>
+<path d="M 223 130 V 442" fill="none" stroke="#30435F" stroke-width="2"/>
+<rect x="252" y="101" width="908" height="58" rx="16" fill="#182840"/>
+<text x="40" y="138" font-size="21" font-weight="400" fill="#BAC9DE">2019–2023</text>
+<circle cx="223" cy="130" r="6" fill="#7DD3FC"/>
+<text x="276" y="139" font-size="25" font-weight="500" fill="#FFFFFF">早稲田アカデミー塾講師</text>
+<rect x="252" y="179" width="908" height="58" rx="16" fill="#182840"/>
+<text x="40" y="216" font-size="21" font-weight="400" fill="#BAC9DE">2021–2023</text>
+<circle cx="223" cy="208" r="6" fill="#7DD3FC"/>
+<text x="276" y="217" font-size="25" font-weight="500" fill="#FFFFFF">LEC公務員試験対策</text>
+<rect x="252" y="257" width="908" height="58" rx="16" fill="#182840"/>
+<text x="40" y="294" font-size="21" font-weight="400" fill="#BAC9DE">2023</text>
+<circle cx="223" cy="286" r="6" fill="#7DD3FC"/>
+<text x="276" y="295" font-size="25" font-weight="500" fill="#FFFFFF">法政大学経済学部卒・Lovias入社</text>
+<rect x="252" y="335" width="908" height="58" rx="16" fill="#182840"/>
+<text x="40" y="372" font-size="21" font-weight="400" fill="#BAC9DE">2025-01</text>
+<circle cx="223" cy="364" r="6" fill="#7DD3FC"/>
+<text x="276" y="373" font-size="25" font-weight="500" fill="#FFFFFF">フリーランス開始</text>
+<rect x="252" y="413" width="908" height="58" rx="16" fill="#182840"/>
+<text x="40" y="450" font-size="21" font-weight="400" fill="#BAC9DE">2025-03</text>
+<circle cx="223" cy="442" r="6" fill="#7DD3FC"/>
+<text x="276" y="451" font-size="25" font-weight="500" fill="#FFFFFF">工務店システム開始</text>
+</svg>
